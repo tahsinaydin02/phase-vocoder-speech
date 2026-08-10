@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- OS cruft ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# --- Editors / IDEs ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Archives ---
+*.zip
+*.tar.gz
+
+# --- Written report / slides ---
+# Not published: cover pages carry identifying course and author details.
+*.pdf
+
+# --- Generated experiment outputs ---
+# Everything under results/ is reproducible by running the experiment scripts.
+# Curated demo assets live in docs/demo/ and are tracked explicitly.
+results/
+
+# Figures written next to the experiment scripts
+experiments/*.png
+
+# --- Data ---
+# Audio corpora are not redistributed; see README "Preparing Data".
+data/original/*
+!data/original/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/self_recorded/*
+!data/self_recorded/.gitkeep
+
+# --- Jupyter ---
+.ipynb_checkpoints/
